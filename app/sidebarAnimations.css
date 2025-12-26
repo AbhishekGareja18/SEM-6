@@ -1,0 +1,59 @@
+/* Futuristic glowing effect and animated underline for sidebar items */
+.sidebar-list-item {
+  position: relative;
+  transition: background 0.3s, transform 0.2s;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sidebar-list-item:hover {
+  background: rgba(0, 255, 255, 0.08);
+  box-shadow: 0 0 8px 2px #00fff7, 0 0 1px 0 #00fff7 inset;
+  transform: scale(1.04) translateX(6px);
+}
+
+.sidebar-list-item .MuiListItemIcon-root {
+  transition: color 0.3s, transform 0.3s;
+}
+
+.sidebar-list-item:hover .MuiListItemIcon-root {
+  color: #00fff7;
+  transform: scale(1.2) rotate(-8deg);
+}
+
+.sidebar-list-item .sidebar-underline {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 4px;
+  height: 2px;
+  background: linear-gradient(90deg, #00fff7 0%, #00ffb3 100%);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transition: transform 0.3s cubic-bezier(.4,2,.6,1);
+}
+
+.sidebar-list-item:hover .sidebar-underline,
+.sidebar-list-item.active .sidebar-underline {
+  transform: scaleX(1);
+}
+
+.sidebar-list-item .MuiListItemText-primary {
+  transition: color 0.3s;
+}
+
+.sidebar-list-item:hover .MuiListItemText-primary,
+.sidebar-list-item.active .MuiListItemText-primary {
+  color: #00fff7;
+  text-shadow: 0 0 6px #00fff7;
+}
+
+.animated-btn {
+  transition: box-shadow 0.3s, transform 0.2s;
+  box-shadow: 0 0 0px #00fff7;
+}
+.animated-btn:hover {
+  box-shadow: 0 0 8px 2px #00fff7;
+  transform: scale(1.08) translateY(-2px);
+} 
